@@ -13,7 +13,16 @@ Dosya ve klasörlerinizi parolayla şifreleyen, internete bağlanmayan, sade bir
 - **Çevrimdışı:** Hiçbir veri internete gönderilmez, parola diske yazılmaz.
 - **Uygulama içi kılavuz:** Yardım menüsü veya `F1`.
 
-## Kurulum
+## İndirme (Windows, hazır `.exe`)
+
+Python kurmadan kullanmak için:
+
+1. [Releases sayfasından](https://github.com/Godard1968s/gizli-kasa/releases/latest) `GizliKasa_v1.3_Windows.zip` dosyasını indirin.
+2. Zip'i açın ve `GizliKasa.exe` dosyasına çift tıklayın.
+
+Uygulama imzalı olmadığı için Windows ilk açılışta "tanınmayan uygulama" uyarısı verebilir. **Daha fazla bilgi → Yine de çalıştır** deyin. Güvenmek istemezseniz kaynak kodu inceleyip kendiniz de çalıştırabilirsiniz (aşağıya bakın).
+
+## Kaynak koddan kurulum (Python ile)
 
 Gereksinimler: Python 3.10+ (tkinter dahil, Windows kurulumunda varsayılan gelir).
 
